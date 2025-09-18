@@ -1,0 +1,47 @@
+# macOS
+.DS_Store
+
+# Archives
+*.zip
+*.7z
+*.rar
+
+# IDEs
+.vscode/
+.idea/
+*.sln
+*.xcodeproj/
+*.xcworkspace/
+
+# Unreal generated
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+*.opensdf
+*.sdf
+*.suo
+*.VC.db
+
+# Project-specific generated under Zoombie
+Zoombie/Binaries/
+Zoombie/DerivedDataCache/
+Zoombie/Intermediate/
+Zoombie/Saved/
+
+# Logs and temps
+*.log
+*.tmp
+*.cache
+
+# Build artifacts
+Build/*
+!Build/*.cs
+
+# Keep content/config/source
+!Content/
+!Config/
+!Source/
+!Zoombie/Content/
+!Zoombie/Config/
+!Zoombie/Source/
